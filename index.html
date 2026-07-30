@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CampusMart — Responsive (Buoi 5)</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="cm-header">
+      <h1 class="cm-brand" data-testid="cm-brand">CampusMart</h1>
+      <nav class="cm-nav" aria-label="Menu chinh" data-testid="cm-nav">
+        <ul>
+          <li><a href="#categories">Trang chu</a></li>
+          <li><a href="#products">San pham</a></li>
+          <li><a href="#subscribe">Gioi thieu</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="cm-main" id="main-content">
+      <section class="cm-hero" id="categories">
+        <h2>Do choi cong nghe cho sinh vien</h2>
+        <a href="#products" class="cm-btn">Xem catalog</a>
+      </section>
+
+      <section id="products">
+        <h2>Danh sach san pham</h2>
+        <div class="cm-grid" data-testid="cm-product-table">
+          <article class="cm-card" data-sku="KB-01">
+            <p class="cm-badge">Ban phim</p>
+            <h3>Keychron K2</h3>
+            <p>1 890 000 đồng</p>
+          </article>
+          <article class="cm-card" data-sku="KB-02">
+            <p class="cm-badge">Ban phim</p>
+            <h3>Akko 3087</h3>
+            <p>1 290 000 đồng</p>
+          </article>
+          <article class="cm-card" data-sku="KB-03">
+            <p class="cm-badge">Ban phim</p>
+            <h3>Leopold FC660M</h3>
+            <p>2 750 000 đồng</p>
+          </article>
+          <article class="cm-card" data-sku="MS-01">
+            <p class="cm-badge">Chuot</p>
+            <h3>Logitech M331</h3>
+            <p>290 000 đồng</p>
+          </article>
+          <article class="cm-card" data-sku="MS-02">
+            <p class="cm-badge">Chuot</p>
+            <h3>Razer Viper</h3>
+            <p>990 000 đồng</p>
+          </article>
+          <article class="cm-card" data-sku="MS-03">
+            <p class="cm-badge">Chuot</p>
+            <h3>Xiaomi Silent</h3>
+            <p>250 000 đồng</p>
+          </article>
+          <article class="cm-card" data-sku="MN-01">
+            <p class="cm-badge">Man hinh</p>
+            <h3>Dell 24 inch</h3>
+            <p>3 200 000 đồng</p>
+          </article>
+          <article class="cm-card" data-sku="MN-02">
+            <p class="cm-badge">Man hinh</p>
+            <h3>LG UltraFine</h3>
+            <p>8 500 000 đồng</p>
+          </article>
+        </div>
+
+        <div class="table-wrap">
+          <table class="cm-table" aria-label="Inventory table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>Name</th>
+                <th>Qty</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>KB-01</td><td>Keychron K2</td><td>3</td><td>1.890.000</td></tr>
+              <tr><td>KB-02</td><td>Akko 3087</td><td>5</td><td>1.290.000</td></tr>
+              <tr><td>KB-03</td><td>Leopold FC660M</td><td>2</td><td>2.750.000</td></tr>
+              <tr><td>MS-01</td><td>Logitech M331</td><td>10</td><td>290.000</td></tr>
+              <tr><td>MS-02</td><td>Razer Viper</td><td>4</td><td>990.000</td></tr>
+              <tr><td>MS-03</td><td>Xiaomi Silent</td><td>8</td><td>250.000</td></tr>
+              <tr><td>MN-01</td><td>Dell 24 inch</td><td>2</td><td>3.200.000</td></tr>
+              <tr><td>MN-02</td><td>LG UltraFine</td><td>1</td><td>8.500.000</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p data-testid="cm-inventory-total">Tong gia tri kho = 41380000</p>
+        <p>So san pham = 8</p>
+      </section>
+
+      <section id="subscribe">
+        <h2>Đăng ký nhận tin</h2>
+        <form data-testid="cm-subscribe-form">
+          <label for="name">Họ tên</label>
+          <input id="name" name="name" type="text" required />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+          <button type="submit">Đăng ký</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>CSE391 - Buoi 5</p>
+    </footer>
+
+    <!-- CM_EXPECT product_count=8 card_count=8 inventory_value=41380000 responsive=640,1024 -->
+  </body>
+</html>
